@@ -7,23 +7,9 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"></script>
 
-<script>
-    VANTA.WAVES({
-        el: "#waves",
-        mouseControls: true,
-        touchControls: true,
-        color: 0x161a22,
-        shininess: 30,
-        waveHeight: 15,
-        waveSpeed: 0.75,
-        zoom: 1
-    });
-</script>
 <body>
-<header class="navbar">
+<header al  ign="center" class="navbar">
     <a href="index.html" class="brand"><img src="favicon.ico" alt="" onerror="this.hidden=true"><span style="color: var(--darkgreen);">CLEAVIS.NET</span></a>
     <nav>
         <details class="dropdown"><summary>Projects</summary><div class="dropdown-content"><a href="design-process.html">Design Process</a><a href="grey-water-shower.html">Grey Water Shower</a><a href="hot-water-timed-shower.html">Hot Water Timed Shower</a><a href="metered-shower.html">Metered Shower</a><a href="tech324.html">Tech324</a></div></details>
@@ -33,7 +19,18 @@
 </header>
 <main >
     <section class="hero" id="waves">
-        <div class="hero-content"><span class="eyebrow">WELCOME TO CLEAVIS.NET</span><span><h4>Gavin Wheeler</h4></h6></span><h1>ENGR 0011 Portfolio</h1><a href="design-process.html" class="primary-button">Start Here</a><br><br><a href="#categories" class="primary-button">Projects</a></div>
+    <div class="hero-content">
+    <span class="eyebrow">WELCOME TO CLEAVIS.NET</span>
+
+    <h2>ENGR 0011 Portfolio</h2>
+
+    <h4>Gavin Wheeler</h4>
+
+    <div class="hero-buttons">
+        <a href="design-process.html" class="primary-button">Design Process</a>
+        <a href="#categories" class="primary-button">Projects</a>
+    </div>
+</div>
     </section>
     <section class="categories" id="categories">
         <h2>My Projects &amp; Teammate Highlights</h2>
@@ -61,5 +58,18 @@
     </section>
 </main>
 <footer>Wheeler Portfolio ENGR 0011</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"></script>
+
+<script>
+    VANTA.WAVES({
+        el: "#waves",
+        color: 0x161a22,
+        shininess: 50,
+        waveHeight: 20,
+        waveSpeed: 0.75,
+        zoom: 1
+    });
+</script>
 </body>
 </html>
