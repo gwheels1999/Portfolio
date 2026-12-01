@@ -7,6 +7,21 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"></script>
+
+<script>
+    VANTA.WAVES({
+        el: "#waves",
+        mouseControls: true,
+        touchControls: true,
+        color: 0x161a22,
+        shininess: 30,
+        waveHeight: 15,
+        waveSpeed: 0.75,
+        zoom: 1
+    });
+</script>
 <body>
 <header class="navbar">
     <a href="index.html" class="brand"><img src="favicon.ico" alt="" onerror="this.hidden=true"><span style="color: var(--darkgreen);">CLEAVIS.NET</span></a>
@@ -16,29 +31,30 @@
         <a href="about.html">About</a>
     </nav>
 </header>
-<main>
+<main >
     <section class="hero" id="waves">
-        <div class="hero-content"><span class="eyebrow">WELCOME TO CLEAVIS.NET</span><h1>ENGR 0011<br>Portfolio</h1><a href="#categories" class="primary-button">Projects</a></div>
+        <div class="hero-content"><span class="eyebrow">WELCOME TO CLEAVIS.NET</span><span><h4>Gavin Wheeler</h4></h6></span><h1>ENGR 0011 Portfolio</h1><a href="design-process.html" class="primary-button">Start Here</a><br><br><a href="#categories" class="primary-button">Projects</a></div>
     </section>
     <section class="categories" id="categories">
-        <h2>Projects</h2>
+        <h2>My Projects &amp; Teammate Highlights</h2>
         <div class="category-grid">
             <a href="grey-water-shower.html" class="card">
                 <img src="images/grey-water-shower.jpg" alt="" onerror="this.onerror=null;this.src='images/placeholder.svg'">
                 <div class="card-text"><h3>Grey Water Shower</h3><h6>Recovering shower water for reuse.</h6><span>View project →</span></div>
             </a>
-            <a href="hot-water-timed-shower.html" class="card">
-                <img src="images/hot-water-timed-shower.jpg" alt="" onerror="this.onerror=null;this.src='images/placeholder.svg'">
-                <div class="card-text"><h3>Hot Water Timed Shower</h3><h6>Encouraging shorter showers through temperature changes.</h6><span>View project →</span></div>
-            </a>
-            <a href="metered-shower.html" class="card">
-                <img src="images/metered-shower.jpg" alt="" onerror="this.onerror=null;this.src='images/placeholder.svg'">
-                <div class="card-text"><h3>Metered Shower</h3><h6>Reducing unnecessary water flow through user actuation.</h6><span>View project →</span></div>
-            </a>
             <a href="tech324.html" class="card">
                     <img src="images/tech324.jpg" alt="" onerror="this.onerror=null;this.src='placeholder.svg'">
                     <div class="card-text"><h3>Tech324</h3><h6>My freshman website project</h6><span>View project →</span></div>
                 </a>
+            <a href="hot-water-timed-shower.html" class="card">
+                <img src="images/hot-water-timed-shower.jpg" alt="" onerror="this.onerror=null;this.src='images/placeholder.svg'">
+                <div class="card-text"><h3>Hot Water Timed Shower</h3><h6>Encouraging shorter showers through temperature changes.</h6><span>View project highlight →</span></div>
+            </a>
+            <a href="metered-shower.html" class="card">
+                <img src="images/metered-shower.jpg" alt="" onerror="this.onerror=null;this.src='images/placeholder.svg'">
+                <div class="card-text"><h3>Metered Shower</h3><h6>Reducing unnecessary water flow through user actuation.</h6><span>View project highlight →</span></div>
+            </a>
+            
         </div>    
     </section>
         <a class="secondary-button" href="design-process.html">Explore the design process →</a>

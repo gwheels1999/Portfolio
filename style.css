@@ -106,8 +106,9 @@ nav a:hover {
     background: #242934;
 }
 
-
 .hero {
+    position: relative;
+    overflow: hidden;
     min-height: 65vh;
     display: flex;
     align-items: center;
