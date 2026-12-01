@@ -26,7 +26,6 @@ a {
     text-decoration: none;
 }
 
-/* Navigation */
 
 .navbar {
     display: flex;
@@ -70,7 +69,6 @@ nav a:hover {
     padding: 10px 20px;
 }
 
-/* Dropdown */
 
 .dropdown {
     position: relative;
@@ -101,7 +99,6 @@ nav a:hover {
     background: #242934;
 }
 
-/* Hero */
 
 .hero {
     min-height: 65vh;
@@ -150,7 +147,6 @@ h1 {
     transform: translateY(-3px);
 }
 
-/* Categories */
 
 .categories {
     padding: 70px 8%;
@@ -218,7 +214,6 @@ footer {
     border-top: 1px solid #252932;
 }
 
-/* Mobile */
 
 @media (max-width: 768px) {
     .navbar {
